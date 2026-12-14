@@ -1,136 +1,191 @@
-![Alfiya Ansari — AI, Data Science & Full-Stack Development](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,45:312E81,100:0891B2&text=ALFIYA%20ANSARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20DATA%20SCIENCE%20%7C%20FULL-STACK%20DEVELOPMENT&descAlignY=58&descSize=16)
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Alfiya Ansari</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+intelligent%2C+data-driven+applications;Turning+complex+data+into+useful+insights;Exploring+LLMs%2C+AI+systems%2C+and+ML)](https://github.com/alfiya-ansari-42)
+<p align="center">
+  <a href="https://alfiya-ansari-42.github.io/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=AI+%26+Data+Science+Engineer;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+LLMs+%C2%B7+ML;Turning+Complex+Data+into+Useful+Insights;Koblenz%2C+Germany+%C2%B7+Open+to+Opportunities" alt="Typing SVG" />
+  </a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-alfiya--ansari--42-181717?style=for-the-badge&logo=github)](https://github.com/alfiya-ansari-42)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alfiyaansari42x@gmail.com)
-![Location](https://img.shields.io/badge/Location-Germany-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white)
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
----
-
-## `whoami` · About Me
-
-```python
-class AlfiyaAnsari:
-    name = "Alfiya Ansari"
-    location = "Koblenz, Germany"
-    education = "M.Sc. Web and Data Science — University of Koblenz"
-    focus = [
-        "Artificial Intelligence & Machine Learning",
-        "LLM-powered applications",
-        "Data Science & Analytics",
-        "Full-stack AI product development",
-    ]
-    currently_building = [
-        "VeriSkill — AI-powered candidate assessment",
-        "InsightIQ — AI-powered automated data analyst",
-        "Explainable AI for healthcare data quality",
-    ]
-
-    motto = "Build thoughtfully. Learn continuously. Make data useful."
-```
-
-I'm a Web and Data Science master's student interested in building practical AI systems that connect machine learning, data engineering, and intuitive applications. I enjoy taking a problem from data exploration through backend development to a usable interface.
-
-- 🎓 M.Sc. Web and Data Science at the **University of Koblenz**.
-- 🧠 Interested in applied AI, LLM workflows, machine learning, and explainable systems.
-- 🛠️ Building end-to-end projects with Python, FastAPI, React, and data tools.
-- 🌱 Continuously learning about reliable AI systems, model evaluation, and deployment.
+<p align="center">
+  <a href="https://alfiya-ansari-42.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=ffffff&labelColor=0d1117&color=0284c7" alt="Portfolio" />
+  </a>
+  <!-- Add your LinkedIn URL below and un-comment this badge
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=0d1117&color=0369a1" alt="LinkedIn" />
+  </a>
+  -->
+  <a href="mailto:alfiyaansari42x@gmail.com">
+    <img src="https://img.shields.io/badge/Email-alfiyaansari42x%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=0d1117&color=0369a1" alt="Email" />
+  </a>
+  <a href="https://gitlab.uni-koblenz.de/alfiyaansari">
+    <img src="https://img.shields.io/badge/GitLab-Research-0d1117?style=for-the-badge&logo=gitlab&logoColor=38bdf8&labelColor=0d1117&color=0369a1" alt="GitLab" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=alfiya-ansari-42&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
-## ✨ Featured Projects
-
-[![VeriSkill](https://github-readme-stats.vercel.app/api/pin/?username=alfiya-ansari-42&repo=VeriSkill-AI-Powered-Candidate-Assessment-Platform&theme=tokyonight&hide_border=true)](https://github.com/alfiya-ansari-42/VeriSkill-AI-Powered-Candidate-Assessment-Platform)
-
-### 🧩 VeriSkill — AI-Powered Candidate Assessment Platform
-
-An AI-powered hiring workflow combining resume analysis, job-skill matching, structured AI interviews, competency evaluation, and candidate reporting.
-
-**Focus:** LLM applications · Resume intelligence · Skill matching · FastAPI · React
-
-[Explore the repository →](https://github.com/alfiya-ansari-42/VeriSkill-AI-Powered-Candidate-Assessment-Platform)
-
-### 📊 InsightIQ — AI-Powered Automated Data Analyst
-
-An automated analytics application that turns uploaded datasets into data profiles, KPIs, dashboards, and meeting-ready business insights.
-
-**Focus:** Data analytics · Automated reporting · Python · Pandas · FastAPI · React
-
-### 🏥 Hybrid Explainable AI Framework for EHR Data Quality
-
-A research project focused on taxonomy-driven assessment and repair of electronic health record data quality issues, combining rule-based checks with explainable and LLM-assisted methods.
-
-**Focus:** Healthcare data · Data quality · Explainable AI · Python · LLM-assisted repair
-
-[Explore the project on GitLab →](https://gitlab.uni-koblenz.de/alfiyaansari/hybrid-ai-framework-for-ehr)
+## 📌 About Me
+- 💡 **AI & Data Science Engineer** based in **Koblenz, Germany (CET)** — building applied AI systems end to end, from data exploration and ML models to backends and usable interfaces.
+- 🎓 **M.Sc. Web and Data Science** @ University of Koblenz.
+- 🚀 Currently building **LLM-powered applications**, automated analytics tools, and **explainable AI** for healthcare data quality with **Python, FastAPI, React & Pandas**.
+- 🌐 Explore my portfolio: **[alfiya-ansari-42.github.io](https://alfiya-ansari-42.github.io/)**
+- 🤝 Open to **AI / ML / Data Science internships, working-student roles & junior positions** (remote or in Germany).
 
 ---
 
-## 🧰 Technology Stack
+## 🎬 Featured Projects — Applied AI & Data
 
-**Languages**
+> Click any preview below to open the project.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alfiya-ansari-42/VeriSkill-AI-Powered-Candidate-Assessment-Platform">
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0F172A,50:312E81,100:0891B2&text=VeriSkill&fontSize=44&fontColor=FFFFFF&fontAlignY=42&desc=AI-Powered%20Candidate%20Assessment&descSize=16&descAlignY=66" width="100%" alt="VeriSkill" />
+      </a>
+      <br />
+      <b><a href="https://github.com/alfiya-ansari-42/VeriSkill-AI-Powered-Candidate-Assessment-Platform">VeriSkill</a></b> · <a href="https://github.com/alfiya-ansari-42/VeriSkill-AI-Powered-Candidate-Assessment-Platform">Source ↗</a><br />
+      <sub>FastAPI · React · LLMs — Resume analysis, job-skill matching, structured AI interviews &amp; competency reports.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alfiya-ansari-42">
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0F172A,50:0E7490,100:22C55E&text=InsightIQ&fontSize=44&fontColor=FFFFFF&fontAlignY=42&desc=AI-Powered%20Automated%20Data%20Analyst&descSize=16&descAlignY=66" width="100%" alt="InsightIQ" />
+      </a>
+      <br />
+      <b>InsightIQ</b> · <a href="https://github.com/alfiya-ansari-42">Source ↗</a><br />
+      <sub>Python · Pandas · FastAPI · React — Turns uploaded datasets into profiles, KPIs, dashboards &amp; meeting-ready insights.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://gitlab.uni-koblenz.de/alfiyaansari/hybrid-ai-framework-for-ehr">
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0F172A,50:7C3AED,100:EC4899&text=EHR%20Data%20Quality&fontSize=40&fontColor=FFFFFF&fontAlignY=42&desc=Hybrid%20Explainable%20AI%20Framework&descSize=16&descAlignY=66" width="100%" alt="Hybrid Explainable AI Framework for EHR Data Quality" />
+      </a>
+      <br />
+      <b><a href="https://gitlab.uni-koblenz.de/alfiyaansari/hybrid-ai-framework-for-ehr">Hybrid XAI for EHR Data Quality</a></b> · <a href="https://gitlab.uni-koblenz.de/alfiyaansari/hybrid-ai-framework-for-ehr">GitLab ↗</a><br />
+      <sub>Python · Explainable AI · LLM-assisted repair — Taxonomy-driven assessment &amp; repair of health-record data quality.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alfiya-ansari-42/Data-Science-Portfolio">
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0F172A,50:B45309,100:F59E0B&text=DS%20Portfolio&fontSize=44&fontColor=FFFFFF&fontAlignY=42&desc=ML%20%C2%B7%20Deep%20Learning%20%C2%B7%20NLP%20%C2%B7%20Big%20Data&descSize=16&descAlignY=66" width="100%" alt="Data Science Portfolio" />
+      </a>
+      <br />
+      <b><a href="https://github.com/alfiya-ansari-42/Data-Science-Portfolio">Data Science Portfolio</a></b> · <a href="https://github.com/alfiya-ansari-42/Data-Science-Portfolio">Source ↗</a><br />
+      <sub>Jupyter · TensorFlow · scikit-learn — Projects across ML, deep learning, NLP, databases &amp; big data.</sub>
+    </td>
+  </tr>
+</table>
 
-**AI · Machine Learning · Data**
+<details>
+  <summary><b>🚀 More Builds — Data Analysis, Big Data &amp; Dashboards (Click to expand)</b></summary>
+  <br />
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+| Project | Source | Stack | What it is |
+| :--- | :--- | :--- | :--- |
+| **[Data-Analysis](https://github.com/alfiya-ansari-42/Data-Analysis)** | [Source](https://github.com/alfiya-ansari-42/Data-Analysis) | Jupyter · Pandas · Matplotlib | Data cleaning, visualization, EDA &amp; dashboards. |
+| **[PySpark](https://github.com/alfiya-ansari-42/PySpark)** | [Source](https://github.com/alfiya-ansari-42/PySpark) | Apache Spark · Python | Large-scale data processing examples with Spark. |
+| **[Proof of Talk Dashboard](https://github.com/alfiya-ansari-42/proof-of-talk-dashboard)** | [Source](https://github.com/alfiya-ansari-42/proof-of-talk-dashboard) | Python | Interactive analytics dashboard. |
+| **[Portfolio Website](https://github.com/alfiya-ansari-42/alfiya-ansari-42.github.io)** | [Live Site ↗](https://alfiya-ansari-42.github.io/) | HTML · CSS · GitHub Pages | My personal portfolio site. |
 
-**Backend · Frontend · Tools**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-Also working with: PySpark, XGBoost, Tableau, Power BI, Jupyter, REST APIs, and LLM integrations.
-
----
-
-## 📈 GitHub Overview
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alfiya-ansari-42&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alfiya-ansari-42&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=alfiya-ansari-42&theme=tokyonight&hide_border=true)
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=alfiya-ansari-42&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1)
-
----
-
-## 🧊 3D Contribution Graph
-
-![3D GitHub contribution graph](https://raw.githubusercontent.com/alfiya-ansari-42/alfiya-ansari-42/main/profile-3d-contrib/profile-night-rainbow.svg)
-
----
-
-## 🐍 Contribution Animation
-
-![Animated contribution snake](https://raw.githubusercontent.com/alfiya-ansari-42/alfiya-ansari-42/output/github-contribution-grid-snake-dark.svg)
-
----
-
-## 🎯 Current Interests
-
-- Building reliable LLM-powered applications and AI workflows.
-- Evaluating machine-learning systems beyond headline accuracy.
-- Making data analysis more accessible through automated analytics.
-- Developing explainable and trustworthy AI for real-world data.
+</details>
 
 ---
 
-## 🤝 Connect
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=alfiya-ansari-42&theme=github-dark&mode=dark" alt="alfiya-ansari-42's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=alfiya-ansari-42&theme=nightowl&hide_border=true&cache_seconds=86400" alt="alfiya-ansari-42's GitHub Streak" width="49%" />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/alfiya-ansari-42)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alfiyaansari42x@gmail.com)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=alfiya-ansari-42&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0891B2,50:312E81,100:0F172A)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=alfiya-ansari-42&theme=github-dark&mode=dark" alt="Alfiya Ansari's Highlighted Repositories" />
+</p>
+
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=alfiya-ansari-42&theme=github-dark&mode=dark" alt="alfiya-ansari-42's Activity Graph" />
+</p>
+
+---
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="SQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## AI · Machine Learning
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Data &amp; Big Data
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" alt="Apache Spark / PySpark" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tableau/tableau-icon.svg" alt="Tableau" width="48" height="48" style="margin: 4px;" /> <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend &amp; Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman / REST APIs" width="48" height="48" style="margin: 4px;" /></p>
+
+---
+
+## 🧭 Education, Research &amp; Focus
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Education &amp; Research</b>
+      <ul>
+        <li><b>M.Sc. Web and Data Science</b> · University of Koblenz</li>
+        <li><b>Research</b> · Hybrid Explainable AI Framework for EHR Data Quality</li>
+        <!-- Add work experience here, e.g. <li><b>Role</b> · Company (2024 – Present)</li> -->
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <b>Current Interests</b>
+      <ul>
+        <li>Reliable LLM-powered applications &amp; AI workflows</li>
+        <li>Evaluating ML systems beyond headline accuracy</li>
+        <li>Accessible, automated data analytics</li>
+        <li>Explainable &amp; trustworthy AI for real-world data</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## ♟️ Off the Clock
+
+<details>
+  <summary><b>Click to watch an animated auto-chess replay</b></summary>
+  <br />
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/chess?username=alfiya-ansari-42&theme=github-dark&mode=light" />
+      <img src="https://www.gitskins.com/api/section/chess?username=alfiya-ansari-42&theme=github-dark&mode=dark" width="420" alt="Animated automatic chess replay" />
+    </picture>
+  </p>
+</details>
+
+---
+
+## 🔗 Connect with Me
+<p align="center">
+  <!-- <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a> -->
+  <a href="mailto:alfiyaansari42x@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a>
+  <a href="https://github.com/alfiya-ansari-42" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg" alt="GitHub" width="40" height="40" style="margin: 0 8px;"/></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=alfiya-ansari-42&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=alfiya-ansari-42&theme=github-dark&mode=light" />
+  <img alt="github-heatmap" src="https://www.gitskins.com/api/section/heatmap?username=alfiya-ansari-42&theme=github-dark&mode=dark" />
+</picture>
+
+<p align="center"><sub>Alfiya Ansari · layout inspired by the <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template · stats by <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
