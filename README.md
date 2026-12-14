@@ -1,303 +1,182 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Alfiya%20Ansari&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Data%20Scientist%20%7C%20ML%20Engineer%20%7C%20Turning%20Raw%20Data%20into%20Real%20Decisions&descAlignY=62&descSize=17" width="100%"/>
+::: {align="center"}
+`<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,45:312E81,100:0891B2&text=ALFIYA%20ANSARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20DATA%20SCIENCE%20%7C%20FULL-STACK%20DEVELOPMENT&descAlignY=58&descSize=16" width="100%" />`{=html}
 
-<div align="center">
+`<a href="https://github.com/alfiya-ansari-42">`{=html}
+`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+intelligent%2C+data-driven+applications;Turning+complex+data+into+useful+insights;Exploring+LLMs%2C+AI+systems%2C+and+ML" alt="Typing SVG" />`{=html}
+`</a>`{=html}
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=800&lines=Data+Science+%7C+Machine+Learning+%7C+Deep+Learning;Python+%7C+SQL+%7C+PySpark+%7C+TensorFlow;Transforming+100K%2B+records+into+actionable+insights;Research+Assistant+%40+University+of+Koblenz)](https://git.io/typing-svg)
+```{=html}
+<p>
+```
+`<a href="https://github.com/alfiya-ansari-42">`{=html}`<img src="https://img.shields.io/badge/GitHub-alfiya--ansari--42-181717?style=for-the-badge&logo=github" alt="GitHub" />`{=html}`</a>`{=html}
+`<a href="mailto:alfiyaansari175@gmail.com">`{=html}`<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />`{=html}`</a>`{=html}
+`<img src="https://img.shields.io/badge/Location-Germany-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />`{=html}
+```{=html}
+</p>
+```
+:::
 
-<br/>
+------------------------------------------------------------------------
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alfiya--ansari175-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfiyaansari42/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-alfiya--ansari--42.github.io-70A5FD?style=flat-square&logo=github&logoColor=white)](https://alfiya-ansari-42.github.io/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-alfiyaansari-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/alfiyaansari/code)
-[![Email](https://img.shields.io/badge/Email-alfiyaansari175%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alfiyaansari175@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=alfiya-ansari-42&color=70A5FD&style=flat-square&label=Profile+Views)](https://github.com/alfiya-ansari-42)
+## `whoami` · About Me
 
-</div>
-
----
-
-## 🧠 About Me
-
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-```python
+``` python
 class AlfiyaAnsari:
-    def __init__(self):
-        self.name        = "Alfiya Ansari"
-        self.location    = "Koblenz, Germany 🇩🇪"
-        self.degree      = "MSc Web & Data Science @ University of Koblenz"
-        self.role        = "Research Assistant (AI & Data Science)"
-        
-        self.stack = [
-            "Python", "SQL", "PySpark",
-            "scikit-learn", "TensorFlow", "XGBoost",
-            "Tableau", "Power BI", "AWS"
-        ]
-        
-        self.currently_learning = [
-            "LLM Architectures & Prompt Engineering",
-            "MLOps & Model Deployment",
-            "Apache Spark on Databricks",
-            "Time Series Forecasting (Advanced)"
-        ]
-        
-        self.fun_fact = "I once cleaned 41,000 UAE property listings\
-                         and found a 2022 price peak of AED 13.6M avg 🏙️"
-    
-    def motto(self):
-        return "Data tells stories — I make them impossible to ignore."
-    
-    def contact(self):
-        return {
-            "email":     "alfiyaansari42x@gmail.com",
-            "linkedin":  "linkedin.com/in/alfiyaansari42",
-            "portfolio": "alfiya-ansari-42.github.io",
-            "kaggle":    "kaggle.com/alfiyaansari"
-        }
+    name = "Alfiya Ansari"
+    location = "Koblenz, Germany"
+    education = "M.Sc. Web and Data Science — University of Koblenz"
+    focus = [
+        "Artificial Intelligence & Machine Learning",
+        "LLM-powered applications",
+        "Data Science & Analytics",
+        "Full-stack AI product development",
+    ]
+    currently_building = [
+        "VeriSkill — AI-powered candidate assessment",
+        "InsightIQ — AI-powered automated data analyst",
+        "Explainable AI for healthcare data quality",
+    ]
 
-me = AlfiyaAnsari()
-print(me.motto())
-# → "Data tells stories — I make them impossible to ignore."
+    motto = "Build thoughtfully. Learn continuously. Make data useful."
 ```
 
-<br clear="right"/>
+I'm a Web and Data Science master's student interested in building
+practical AI systems that connect machine learning, data engineering,
+and intuitive applications. I enjoy taking a problem from data
+exploration through backend development to a usable interface.
 
----
+-   🎓 M.Sc. Web and Data Science at the **University of Koblenz**.
+-   🧠 Interested in applied AI, LLM workflows, machine learning, and
+    explainable systems.
+-   🛠️ Building end-to-end projects with Python, FastAPI, React, and
+    data tools.
+-   🌱 Continuously learning about reliable AI systems, model
+    evaluation, and deployment.
 
-## 🛠️ Tech Stack
+------------------------------------------------------------------------
 
-### 🐍 Languages & Core Libraries
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+## ✨ Featured Projects
 
-### 📊 Data Science & ML
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=xgboost&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=lightgbm&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-8CAAE6?style=flat-square&logo=python&logoColor=white)
+::: {align="center"}
+`<a href="https://github.com/alfiya-ansari-42/VeriSkill-AI-Powered-Candidate-Assessment-Platform">`{=html}
+`<img src="https://github-readme-stats.vercel.app/api/pin/?username=alfiya-ansari-42&repo=VeriSkill-AI-Powered-Candidate-Assessment-Platform&theme=tokyonight&hide_border=true" alt="VeriSkill repository card" />`{=html}
+`</a>`{=html}
+`<a href="https://github.com/alfiya-ansari-42/InsightIQ-AI-Powered-Automated-Data-Analyst">`{=html}
+`<img src="https://github-readme-stats.vercel.app/api/pin/?username=alfiya-ansari-42&repo=InsightIQ-AI-Powered-Automated-Data-Analyst&theme=tokyonight&hide_border=true" alt="InsightIQ repository card" />`{=html}
+`</a>`{=html}
+:::
 
-### 📈 BI & Visualization
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+### 🧩 VeriSkill --- AI-Powered Candidate Assessment Platform
 
-### ☁️ Cloud, Big Data & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+An AI-powered hiring workflow that brings together resume analysis,
+job-skill matching, structured AI interviews, competency evaluation, and
+candidate reporting.
 
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Amazon Redshift](https://img.shields.io/badge/Redshift-8C4FFF?style=flat-square&logo=amazonredshift&logoColor=white)
+**Focus:** LLM applications · Resume intelligence · Skill matching ·
+FastAPI · React
 
----
+[Explore the repository
+→](https://github.com/alfiya-ansari-42/VeriSkill-AI-Powered-Candidate-Assessment-Platform)
 
-## 📊 GitHub Stats
+### 📊 InsightIQ --- AI-Powered Automated Data Analyst
 
-<div align="center">
+An automated analytics application that turns uploaded CSV or Excel
+files into data profiles, KPIs, interactive dashboards, and
+meeting-ready business insights.
 
-<a href="https://github.com/alfiya-ansari-42">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=alfiya-ansari-42&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
-<a href="https://github.com/alfiya-ansari-42">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfiya-ansari-42&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</a>
+**Focus:** Data analytics · Automated reporting · Python · Pandas ·
+FastAPI · React
 
-</div>
+[Explore the repository
+→](https://github.com/alfiya-ansari-42/InsightIQ-AI-Powered-Automated-Data-Analyst)
 
----
+### 🏥 Hybrid Explainable AI Framework for EHR Data Quality
 
-## 🔥 Streak Stats
+A research project focused on taxonomy-driven assessment and repair of
+electronic health record data quality issues, combining rule-based
+checks with explainable and LLM-assisted methods.
 
-<div align="center">
+**Focus:** Healthcare data · Data quality · Explainable AI · Python ·
+LLM-assisted repair
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=alfiya-ansari-42&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://github.com/alfiya-ansari-42)
+[Explore the project on GitLab
+→](https://gitlab.uni-koblenz.de/alfiyaansari/hybrid-ai-framework-for-ehr)
 
-</div>
+------------------------------------------------------------------------
 
----
+## 🧰 Technology Stack
 
-## 📈 Activity Graph
+::: {align="center"}
+### Languages
 
-<div align="center">
+`<img src="https://skillicons.dev/icons?i=python,sql,js,ts,html,css" alt="Languages" />`{=html}
 
-[![Alfiya's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alfiya-ansari-42&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/alfiya-ansari-42)
+### AI · Machine Learning · Data
 
-</div>
+`<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch" alt="AI and machine learning tools" />`{=html}
 
----
+### Backend · Frontend
 
-## 🏆 Trophy Wall
+`<img src="https://skillicons.dev/icons?i=fastapi,flask,react,vite,tailwind" alt="Backend and frontend tools" />`{=html}
 
-<div align="center">
+### Data Engineering · Cloud · Tools
 
-[![Trophy](https://github-profile-trophy.vercel.app/?username=alfiya-ansari-42&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/alfiya-ansari-42)
+`<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode" alt="Cloud and developer tools" />`{=html}
+:::
 
-</div>
+**Also working with:** Pandas, NumPy, PySpark, XGBoost, Tableau, Power
+BI, Jupyter, REST APIs, and LLM integrations.
 
----
+------------------------------------------------------------------------
 
-## 💼 Work Experience
+## 📈 GitHub Overview
 
-<details open>
-<summary><b>🔬 Research Assistant (AI & Data Science) — University of Koblenz</b> &nbsp;|&nbsp; Oct 2025 – Present &nbsp;|&nbsp; Koblenz, Germany 🇩🇪</summary>
+::: {align="center"}
+`<img height="165" src="https://github-readme-stats.vercel.app/api?username=alfiya-ansari-42&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics" />`{=html}
+`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfiya-ansari-42&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />`{=html}
 
-<br/>
+`<img src="https://github-readme-streak-stats.herokuapp.com/?user=alfiya-ansari-42&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%" />`{=html}
 
-> ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+`<img src="https://github-profile-trophy.vercel.app/?username=alfiya-ansari-42&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" width="95%" />`{=html}
+:::
 
-- 🤖 Developed and evaluated **5+ ML/DL models** (Random Forest, XGBoost, Neural Networks) for classification and multivariate time-series forecasting
-- 📦 Processed **100K+ records** using Python and PySpark, enabling scalable distributed analytics pipelines
-- 📈 Improved model performance by **20–35%** through advanced feature engineering, hyperparameter tuning (GridSearchCV), and cross-validation
-- 📊 Benchmarked models with **ROC-AUC up to 0.91**, RMSE, and other statistical metrics to select production-optimal models
+------------------------------------------------------------------------
 
-</details>
+## 🧊 3D Contribution Graph
 
-<br/>
+::: {align="center"}
+`<img src="https://raw.githubusercontent.com/alfiya-ansari-42/alfiya-ansari-42/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph" width="95%" />`{=html}
+:::
 
-<details>
-<summary><b>📊 Data Science Intern — AB Technologies</b> &nbsp;|&nbsp; Feb 2023 – Mar 2023 &nbsp;|&nbsp; Nagercoil, India 🇮🇳</summary>
+------------------------------------------------------------------------
 
-<br/>
+## 🐍 Contribution Animation
 
-> ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+::: {align="center"}
+`<img src="https://raw.githubusercontent.com/alfiya-ansari-42/alfiya-ansari-42/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" />`{=html}
+:::
 
-- 🔧 Built **end-to-end data pipelines** using Python, SQL, MySQL, and MongoDB; processed **100K+ structured records** with Pandas and NumPy
-- 📉 Reduced manual data processing time by **~40%** through automated analytical workflows
-- 🧠 Developed and optimized ML and DL models (Linear/Logistic Regression, Random Forest, TensorFlow Neural Networks), improving prediction accuracy by **50%+**
-- 📊 Created interactive dashboards in Tableau and Power BI to surface KPIs and business insights to stakeholders
+------------------------------------------------------------------------
 
-</details>
+## 🎯 Current Interests
 
-<br/>
+-   Building reliable LLM-powered applications and AI workflows.
+-   Evaluating machine-learning systems beyond headline accuracy.
+-   Making data analysis more accessible through automated analytics.
+-   Developing explainable and trustworthy AI for real-world data.
 
-<details>
-<summary><b>🎓 Volunteer Tutor — RCET</b> &nbsp;|&nbsp; Sep 2022 – Mar 2023 &nbsp;|&nbsp; Kanyakumari, India 🇮🇳</summary>
+------------------------------------------------------------------------
 
-<br/>
+## 🤝 Connect
 
-> ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Statistics](https://img.shields.io/badge/Statistics-8B4513?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square)
+::: {align="center"}
+`<a href="https://github.com/alfiya-ansari-42">`{=html}
+`<img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github" alt="GitHub profile" />`{=html}
+`</a>`{=html} `<a href="mailto:alfiyaansari175@gmail.com">`{=html}
+`<img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />`{=html}
+`</a>`{=html}
 
-- 👩‍🏫 Tutored **15+ undergraduate students** in Python, statistics, and machine learning (regression, classification, model evaluation)
-- 💻 Conducted **50+ hands-on coding sessions** covering data preprocessing, feature engineering, and algorithms (Decision Trees, KNN)
-- 📋 Designed **10+ mini-projects** and structured learning plans, measurably improving student concept retention and performance
+`<br/>`{=html}`<br/>`{=html}
 
-</details>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| 🗂️ Project | 🛠️ Stack | 🎯 Key Highlights |
-|:---|:---|:---|
-| [**🏙️ Bayut UAE Real Estate Intelligence Dashboard**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/Tableau%20-%20Bayut%20Property%20Sales%20Intelligence) | SQL · Python · Pandas · Tableau | Cleaned **41K listings**, analyzed **AED 156.7B** total sales, identified **AED 13.6M** 2022 price peak |
-| [**🏠 Real Estate Fair Value & Overpricing Detector**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/Real-Estate%20Fair%20Value%20%26%20Overpricing%20Predictor) | Python · LightGBM · XGBoost · Scikit-learn | **231 engineered features**, MAE 189K (XGBoost), **99.78% coverage** on P10–P90 intervals |
-| [**🏥 Hospital Admission Analytics & Forecasting**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/Hospital%20Admission%20Analytics%20%26%20Predictive%20Modeling%20Platform) | Python · XGBoost · Streamlit · Seaborn | **68% multiclass accuracy** on 3,152 test samples; live Streamlit risk-assessment dashboard |
-| [**🔍 Fraud Detection with PySpark & Gradient Boosting**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/PySpark%20Analysis%20for%20Better%20Fraud%20Detection%20with%20Gradient%20Boosting) | PySpark · Spark MLlib · Python | **98.7% accuracy**, 1.00 precision, 0.987 recall on distributed fraud pipeline |
-| [**⚠️ Workplace Safety Risk Intelligence Platform**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/Workplace%20Safety%20Risk%20Intelligence%20Platform) | Python · Deep Learning · TensorFlow | AI-powered accident severity prediction & safety risk classification |
-| [**📉 Customer Churn Prediction Dashboard**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/StreamChurn%20AI%20%E2%80%94%20Predicting%20OTT%20User%20Churn%20Using%20Machine%20Learning) | Python · Scikit-learn · Streamlit | End-to-end churn prediction for OTT platform with interactive ML dashboard |
-
-</div>
-
----
-
-## 🏅 Achievements
-
-<div align="center">
-
-| 🏆 | Achievement | Details |
-|:---:|:---|:---|
-| 🎓 | **Academic Excellence Award (3×)** | Graduated B.E. with **CGPA 9.0/10** — First Class with Distinction |
-| 🔬 | **Research at University of Koblenz** | Applied ML research in supervised learning and time-series forecasting |
-| 🥇 | **Inter-College & National Competitions** | Winner and finalist in multiple national-level technical competitions |
-| 👑 | **Student Council Member** | Elected council member; coordinated academic and technical events |
-| 📜 | **5+ Industry Certifications** | Google Data Analytics · Databricks Spark · DeepLearning.AI · Udemy ML & SQL |
-
-</div>
-
----
-
-## 🎓 Education
-
-<div align="center">
-
-| 🎓 Degree | 🏛️ Institution | 📅 Period | 📊 Score |
-|:---|:---|:---:|:---:|
-| **MSc Web & Data Science** | University of Koblenz, Germany 🇩🇪 | Oct 2024 – Present | **2.1 (Current)** |
-| **B.E. Computer Science** | Anna University, India 🇮🇳 | Aug 2019 – Jul 2023 | **9.0 / 10** |
-
-</div>
-
----
-
-## 📚 Currently Learning
-
-```
-🤖 LLM Architectures     → Transformers, Prompt Engineering, RAG Systems
-⚡ Apache Spark           → Databricks, Distributed ML Pipelines, Streaming
-🚀 MLOps                 → Model Deployment, CI/CD for ML, Model Monitoring
-📈 Advanced Forecasting  → LSTM, Prophet, Temporal Fusion Transformers
-☁️  AWS Data Engineering  → Redshift, SageMaker, Glue, Lambda
-```
-
----
-
-## 📜 Certifications
-
-<div align="center">
-
-| 📋 Certification | 🏢 Provider | 📅 Year |
-|:---|:---:|:---:|
-| Large Language Models: Foundation Models from the Ground Up | Databricks | 2025 |
-| Apache Spark Programming with Databricks | Databricks | 2025 |
-| Google Data Analytics Certificate | Coursera (Google) | — |
-| Deep Learning Specialization | DeepLearning.AI | — |
-| Machine Learning with Python | Udemy | — |
-| SQL for Data Analytics | Udemy | — |
-| Data Science Bootcamp | Udemy | — |
-
-</div>
-
----
-
-## 🌐 Languages
-
-<div align="center">
-
-![English](https://img.shields.io/badge/English-C1%20Advanced-70A5FD?style=flat-square)
-![German](https://img.shields.io/badge/German-Beginner-BF91F3?style=flat-square)
-![Tamil](https://img.shields.io/badge/Tamil-Native-38BDAE?style=flat-square)
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Let's Connect & Collaborate!
-
-*"Data tells stories — I make them impossible to ignore."*
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfiyaansari42/)
-[![Portfolio](https://img.shields.io/badge/View%20Portfolio-70A5FD?style=for-the-badge&logo=github&logoColor=white)](https://alfiya-ansari-42.github.io/)
-[![Email](https://img.shields.io/badge/Send%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alfiyaansari175@gmail.com)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+`<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0891B2,50:312E81,100:0F172A" width="100%" />`{=html}
+:::
